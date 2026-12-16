@@ -17,5 +17,8 @@ The signed-in Supabase SQL Editor executed the Python-generated SQL in Dinesh-FD
 ## Completion status
 The local executed copy has 131 executed code cells and no saved cell errors. Its last database cell correctly reports that Colab Secrets are unavailable outside Colab; the live Python-to-Supabase append still needs to be run in Colab. The API dataset contains the 250-row response exported from the authenticated RapidAPI playground; a fresh API request requires the saved RAPIDAPI_KEY secret.
 
+## GitHub repository
+This project is published on the public `main` branch at [github.com/dineshs-29-glitch/Dinesh_FDE_project](https://github.com/dineshs-29-glitch/Dinesh_FDE_project). The repository keeps the notebook and supporting documents at the root, CSV/JSON data in `data/`, and dashboard PNGs in `dashboards/`. The GitHub PDF is a losslessly re-compressed copy of the 19-page presentation, prepared to fit GitHub's browser upload limit; the local submission PDF is unchanged.
+
 ## Submission
-Submit the executed notebook and presentation PDF. Supporting CSVs, dashboards, SQL, requirements, README, viva guide, verification outputs, the small Colab data ZIP and this ZIP are included. Upload to GitHub only to the requested private repository; a successful push has not yet been confirmed.
+For the course submission, upload the executed notebook and presentation PDF. The repository also contains supporting CSVs, dashboards, SQL, requirements, this README, the viva guide, verification outputs, and the small Colab data ZIP.
