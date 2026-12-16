@@ -1,0 +1,6 @@
+﻿dataset,source,source_url,collection_date,raw_rows,clean_rows
+cars,"Cardekho used cars in Chennai, page 2",https://www.cardekho.com/used-cars+in+chennai/page-2,2026-12-16,20,20
+watches,"JustWatches men's watches under ₹20,000",https://www.justwatches.com/collections/watches-for-men-under-20000,2026-12-16,16,16
+televisions,"Flipkart smart TVs under ₹30,000","https://www.flipkart.com/televisions/~best-smart-tv-under-rs30000/pr?sid=ckf,czl",2026-12-16,47,44
+phones,"Flipkart 5G phones under ₹30,000",https://www.flipkart.com/q/5g-mobiles-under-30000,2026-12-16,24,18
+imdb_api,IMDb 236 Top 250 Movies via RapidAPI playground,https://imdb236.p.rapidapi.com/api/imdb/top250-movies,2026-12-16,250,250

@@ -1,0 +1,6 @@
+dataset,raw_rows,clean_rows,duplicates_after_clean,missing_cells,required_columns_present
+cars,20,20,0,0,True
+watches,16,16,0,3,True
+televisions,47,44,0,15,True
+phones,24,18,0,3,True
+movies,250,250,0,46,True
