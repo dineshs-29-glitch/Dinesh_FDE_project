@@ -1,0 +1,12 @@
+# Credentials and local runtime files
+.env
+.env.*
+*.env
+secrets.json
+*.pem
+*.key
+
+# Python and notebook runtime files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/

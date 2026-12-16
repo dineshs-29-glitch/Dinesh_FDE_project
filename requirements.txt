@@ -1,0 +1,10 @@
+pandas>=2.2,<4
+requests>=2.32
+beautifulsoup4>=4.12
+matplotlib>=3.9
+SQLAlchemy>=2.0
+psycopg[binary]>=3.2
+ipykernel>=6.29
+jupyterlab>=4.2
+nbformat>=5.10
+tzdata

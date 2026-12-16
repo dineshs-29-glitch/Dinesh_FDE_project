@@ -1,0 +1,83 @@
+{
+  "cars": {
+    "n": 20,
+    "avg_price": 1133937,
+    "price_min": 295579,
+    "price_max": 7300000,
+    "avg_km": 59292,
+    "corr": -0.451,
+    "top_year": 2017,
+    "top_year_count": 4,
+    "top_model": "Creta",
+    "top_address": "Vadapalani, Chennai",
+    "expensive": {
+      "title": "2024 Mercedes-Benz E-Class",
+      "year": 2024,
+      "km_driven": 4943,
+      "price_inr": 7300000
+    }
+  },
+  "watches": {
+    "n": 16,
+    "avg_price": 14714,
+    "price_min": 10497,
+    "price_max": 19995,
+    "top_brand": "Guess",
+    "top_brand_count": 9,
+    "avg_rating": 4.42,
+    "missing_ratings": 3,
+    "highest_review": {
+      "title": "Timex E Class Round 44mm Black Dial Analog Men Watch - TWEG16716",
+      "review_count": 23,
+      "rating": 3.96
+    },
+    "corr": -0.38
+  },
+  "televisions": {
+    "n": 44,
+    "avg_price": 21333,
+    "above_avg": 20,
+    "price_min": 9259,
+    "price_max": 29999,
+    "top_year": 2025,
+    "max_sound": 50.0,
+    "max_sound_title": "MOTOROLA 109 cm (43 inch) QLED Full HD Smart Google TV 2026 Edition",
+    "missing_ratings": 5,
+    "corr": -0.067
+  },
+  "phones": {
+    "n": 18,
+    "avg_price": 26907,
+    "price_min": 23999,
+    "price_max": 29999,
+    "avg_ram": 6.44,
+    "avg_rom": 135.11,
+    "top_processor": "Snapdragon 6s Gen 4 Processor",
+    "top_processor_count": 5,
+    "max_battery": 9000.0,
+    "max_battery_title": "POCO X8 5G (Frost White, 128 GB)",
+    "max_battery_price": 27999,
+    "missing_front_camera": 1,
+    "missing_processor": 1,
+    "missing_warranty": 1,
+    "corr": 0.215
+  },
+  "movies": {
+    "n": 250,
+    "avg_rating": 8.312,
+    "earliest": 1921,
+    "latest": 2026,
+    "missing": {
+      "id": 0,
+      "primaryTitle": 0,
+      "startYear": 0,
+      "genres": 0,
+      "runtimeMinutes": 0,
+      "averageRating": 0,
+      "numVotes": 0,
+      "metascore": 19,
+      "budget": 23,
+      "grossWorldwide": 4
+    }
+  }
+}
